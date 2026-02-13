@@ -1,3 +1,2 @@
-let age=21;
-//age=20;
-console.log(age);
+let x=5;
+x=8;
